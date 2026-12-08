@@ -16,7 +16,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
-  "http://localhost:5173",
+  "https://medicare-frontend-fdt5.onrender.com",
   "https://medicare-admin-gbd4.onrender.com",
 ];
 
