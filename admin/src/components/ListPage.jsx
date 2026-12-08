@@ -98,7 +98,7 @@ function getSortedScheduleDates(scheduleLike) {
 }
 
 const ListPage = () => {
-  const API_BASE = "http://localhost:5000";
+  const API_BASE = "https://medicare-backend-6h1y.onrender.com";
   const { getToken } = useAuth();
 
   const [doctors, setDoctors] = useState([]);

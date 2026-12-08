@@ -13,7 +13,7 @@ import {
 
 import { dashboardStyles as s } from "../assets/dummyStyles";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "https://medicare-backend-6h1y.onrender.com";
 const DOCTORS_API = `${API_BASE}/api/doctors?limit=200`;
 const PATIENT_COUNT_API = `${API_BASE}/api/appointments/patients/count`;
 

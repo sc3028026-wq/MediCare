@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { serviceListStyles as s } from "../assets/dummyStyles";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "https://medicare-backend-6h1y.onrender.com";
 
 const MONTHS = [
   "Jan",
