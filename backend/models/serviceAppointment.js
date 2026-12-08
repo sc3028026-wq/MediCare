@@ -37,7 +37,6 @@ const serviceAppointmentSchema = new mongoose.Schema(
             type: mongoose.Schema.Types.ObjectId,
             ref: "Service",
             required: true,
-            index: true,
         },
 
         serviceName: {
@@ -160,7 +159,6 @@ const serviceAppointmentSchema = new mongoose.Schema(
             sessionId: {
                 type: String,
                 default: "",
-                index: true,
             },
 
             meta: {
