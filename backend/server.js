@@ -17,7 +17,7 @@ const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "http://localhost:5174",
+  "https://medicare-admin-gbd4.onrender.com",
 ];
 
 // CORS configuration
